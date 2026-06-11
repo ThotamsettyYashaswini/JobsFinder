@@ -107,7 +107,7 @@ function HomePage() {
           <div className="hidden md:flex gap-6 text-sm font-medium uppercase tracking-wider">
             <a href="#feed" className="text-foreground">Find Work</a>
             <a href="#tracker" className="text-muted-foreground hover:text-primary transition-colors">Track Apps</a>
-            <a href="#upskill" className="text-muted-foreground hover:text-primary transition-colors">Upskill</a>
+            {/* <a href="#upskill" className="text-muted-foreground hover:text-primary transition-colors">Upskill</a> */}
           </div>
         </div>
         <div className="flex items-center gap-4">
@@ -347,11 +347,10 @@ function HomePage() {
                       </div>
                       <button
                         onClick={() => handleApply(job)}
-                        className={`px-6 py-2.5 rounded-xl font-bold uppercase tracking-widest text-xs flex items-center gap-2 transition-colors cursor-pointer ${
-                          applied
+                        className={`px-6 py-2.5 rounded-xl font-bold uppercase tracking-widest text-xs flex items-center gap-2 transition-colors cursor-pointer ${applied
                             ? "bg-accent text-accent-foreground"
                             : "bg-foreground text-background hover:bg-primary"
-                        }`}
+                          }`}
                       >
                         {applied ? (<><CheckCircle2 className="size-4" /> Applied · Tracking</>) : (<>Apply Now <ExternalLink className="size-3.5" /></>)}
                       </button>
